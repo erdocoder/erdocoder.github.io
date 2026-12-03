@@ -129,6 +129,38 @@
       font-size: 1.08rem;
     }
 
+    .gameplay-screenshots {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 560px;
+      margin: 32px auto 28px;
+      text-align: center;
+    }
+
+    .gameplay-screenshots figure { margin: 0; }
+
+    .gameplay-screenshots img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+    }
+
+    .gameplay-screenshots figcaption {
+      margin-top: 8px;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    @media (max-width: 460px) {
+      .gameplay-screenshots {
+        grid-template-columns: 1fr;
+        max-width: 270px;
+      }
+    }
+
     .modes {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -236,6 +268,20 @@
         race against the clock, and progress through increasingly challenging mathematics.
         A wide variety of equation patterns keeps each run fresh, and all required answers are integers.
       </p>
+    </section>
+
+    <section class="gameplay-screenshots" aria-label="Equation Genius screenshots">
+      <figure>
+        <img src="screenshots/solo-gameplay.webp" width="600" height="1304"
+          decoding="async" alt="Solo gameplay with a countdown timer, an algebra equation, and a numeric keypad">
+        <figcaption>Solo Play</figcaption>
+      </figure>
+
+      <figure>
+        <img src="screenshots/shared-challenge.webp" width="600" height="1298"
+          loading="lazy" decoding="async" alt="Shared 90-second challenge invitation with a score of 125 to beat and a Play button">
+        <figcaption>Challenge Friends</figcaption>
+      </figure>
     </section>
 
     <section class="feature-panel">
