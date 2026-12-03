@@ -154,6 +154,13 @@
       font-weight: 650;
     }
 
+    @media (min-width: 651px) {
+      .gameplay-screenshots { gap: 34px; }
+      .gameplay-screenshots figure:first-child img { transform: rotate(-2.5deg); }
+      .gameplay-screenshots figure:last-child img { transform: rotate(2.5deg); }
+      .gameplay-screenshots figcaption { margin-top: 16px; }
+    }
+
     @media (max-width: 460px) {
       .gameplay-screenshots {
         grid-template-columns: 1fr;
@@ -278,9 +285,9 @@
       </figure>
 
       <figure>
-        <img src="screenshots/shared-challenge.webp" width="600" height="1298"
-          loading="lazy" decoding="async" alt="Shared 90-second challenge invitation with a score of 125 to beat and a Play button">
-        <figcaption>Challenge Friends</figcaption>
+        <img src="screenshots/league-gameplay.webp" width="600" height="1299"
+          loading="lazy" decoding="async" alt="90-second League Challenge gameplay showing the timer, an equation, and four answer choices">
+        <figcaption>Daily League Challenge</figcaption>
       </figure>
     </section>
 
